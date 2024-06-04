@@ -1,6 +1,9 @@
 Deze bibliotheek biedt een makkelijke en leuke manier om de basis van het programmeren van forks en loops in Python te leren. Je kan een robotarm programmeren die dozen van één stapel naar een andere stapel kan verplaatsen. Daarnaast kun je ook diverse instructies aan je robotarm geven om bijvoorbeeld de kleur van een doos te achterhalen, hiermee zou je dus dozen kunnen stapelen op basis van kleur. Je kunt de robotarm ook zelf besturen met jouw toetsenbord, om uit te vogelen hoe je dozen het beste kan verplaatsen. Maar daarna gaan automatiseren!
 
-![robot arm](https://github.com/davinci-ao/robotarm-python-2021/blob/main/readme/exercise12.png "Robotarm")
+
+![robotarm](https://github.com/davinci-ao/robotarm-python-2024/assets/6870547/83a3fdcf-4787-44fd-9d6b-9eda59a31ea3 "Robotarm")
+
+
 
 ## Aan de slag met de bibliotheek
 * Begin met het maken van een python programma met de volgende inhoud:
@@ -78,6 +81,8 @@ Toon het rapport van de mission. In een mission doe je de challenge op een bepaa
 ``` Python
 robotArm.report()
 ```
+#### Voorbeeld van rapport:
+![robotarm2](https://github.com/davinci-ao/robotarm-python-2024/assets/6870547/7835ad02-6b5f-496a-a0f0-e44551eefeab)
 ### robotArm.wait()
 Wacht met verdere uitvoering van het programma.
 #### Code voorbeeld
