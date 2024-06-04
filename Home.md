@@ -21,12 +21,19 @@ Deze bibliotheek biedt een makkelijke en leuke manier om de basis van het progra
 ```
 * Installeer de laatste versie Python op jouw computer
 * Installeer de pygame module in de terminal met: pip install pygame
-* Plaats de RobotArm.py in dezelfde map als jouw python programma, bijvoorbeeld example.py
+* Plaats de RobotArm.py en de robotArmChallenges.py in dezelfde map als jouw python programma, bijvoorbeeld example.py
 * Test of je code werkt door het in de terminal op te starten met: python example.py
 * Check in de terminal welke fouten er worden gegeven bij de uitvoering van jouw programma
 * Voor meer info over de vele mogelijkheden van de robotarm lees ook de documentatie in RobotArm.py
 * Als de robotarm jouw code niet goed kan uitvoeren, dan krijg je een melding. Bijvoorbeeld **hit right border!** wanneer de robotarm te ver naar rechts moet.
 * Als de robotarm onnodige acties uitvoert, dan krijg je waarschuwingen
+* Het level bepaalt de criteria waaraan de code moet voldoen:
+### Levels:
+* **0**: geen criteria, er wordt nergens op gelet
+* **1**: de code moet de dozen volgens de challenge verplaatsen; errors zijn niet toegestaan.
+* **2**: als level 1 en bovendien mag het aantal coderegels het opgegeven maximum van de challenge niet overschrijden
+* **3**: als level 2 en bovendien mag het aantal robotarm-acties het opgegeven maximum van de challenge niet overschrijden; waarschuwingen niet toegestaan
+
 
 ## Methodes die je kan gebruiken
 ### robotArm.moveRight()
@@ -66,13 +73,13 @@ Geeft True als de stack onder de robotarm leeg is, anders False. Dit kan je gebr
 if not robotArm.stackEmpty(): robotArm.grab()
 ```
 ### robotArm.report()
-Toon het raport van de challenge. Heb je de dozen op de juiste manier verplaatst? Is het aantal coderegels minimaal? Is het aantal acties beperkt?
+Toon het rapport van de mission. In een mission doe je de challenge op een bepaald level. Heb je de dozen op de juiste manier verplaatst? Is het aantal coderegels minimaal? Is het aantal acties beperkt? Heb je geen errors? Heb je geen waarschuwingen?
 #### Code voorbeeld
 ``` Python
 robotArm.report()
 ```
 ### robotArm.wait()
-Wacht met verdere uitvoering van het programma
+Wacht met verdere uitvoering van het programma.
 #### Code voorbeeld
 ``` Python
 robotArm.wait()
