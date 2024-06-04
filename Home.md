@@ -95,6 +95,12 @@ Ga de robotarm bedienen met jouw pijltjes toetsen. Maar het is leuker om bepaald
 ``` Python
 robotArm.operate()
 ```
+### robotArm.showSolution()
+Toont de solution, dus hoe de dozen verplaatst moeten zijn. Als je niet weet wat de bedoeling van de challenge is gebruik je deze methode. Na showSolution() stopt de verdere werking van de robotarm.
+#### Code voorbeeld
+``` Python
+robotArm.showSolution()
+```
 ## Eigenschappen die je kunt wijzigen
 ### robotArm.speed 
 Bepaalt de snelheid waarmee de robotarm beweegt. Standaard staat deze op 1. De minimale waarde is 0 (echt sloom) en de maximale waarde die je kunt opgeven is 5. Je kunt de snelheid ook verhogen en verlagen tijdens het runnen van de code met de pijltjestoetsen: omhoog en omlaag!
