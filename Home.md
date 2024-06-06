@@ -75,6 +75,12 @@ Geeft True als de stack onder de robotarm leeg is, anders False. Dit kan je gebr
 ``` Python
 if not robotArm.stackEmpty(): robotArm.grab()
 ```
+### robotArm.stackIndex()
+Geeft de stackpositie van de robotarm. Dit kan je gebruiken om te voorkomen dat de robotarm onnodig moet grijpen waar geen doos meer is.
+#### Code voorbeeld
+``` Python
+position = robotArm.stackIndex()
+```
 ### robotArm.report()
 Toon het rapport van de mission. In een mission doe je de challenge op een bepaald level. Heb je de dozen op de juiste manier verplaatst? Is het aantal coderegels minimaal? Is het aantal acties beperkt? Heb je geen errors? Heb je geen waarschuwingen?
 #### Code voorbeeld
